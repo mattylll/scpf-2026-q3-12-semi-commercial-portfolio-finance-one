@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/scpf-2026-q3-12-semi-commercial-portfolio-finance-one/sitemap.xml
